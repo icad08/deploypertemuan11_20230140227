@@ -13,6 +13,7 @@ import java.util.UUID;
 
 @Service
 public class AuthService {
+
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
 
