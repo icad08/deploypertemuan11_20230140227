@@ -13,6 +13,7 @@ public class HomeController {
 
     private final AuthService authService;
 
+
     @GetMapping("/home")
     public String home(Model model) {
 
